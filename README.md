@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Music Academy
+
+A responsive music academy landing page built with Next.js. The interface introduces the academy, highlights featured courses, explains the learning experience, showcases student testimonials, and presents upcoming webinars.
+
+## Features
+
+- Hero section with a call-to-action for exploring courses
+- Featured course cards populated from local JSON data
+- Sticky learning-benefits section
+- Animated testimonial carousel
+- Upcoming webinar cards
+- Responsive navigation with a courses dropdown
+- Dark theme with custom gradients, spotlight effects, and motion
+
+## Tech Stack
+
+- [Next.js 16](https://nextjs.org/) with the App Router
+- [React 19](https://react.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Tailwind CSS 4](https://tailwindcss.com/)
+- [Motion](https://motion.dev/) for animations
+- [Geist](https://vercel.com/font) via `next/font`
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 20 or newer
+- npm
+
+### Installation
+
+```bash
+npm install
+```
+
+### Development
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in a browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Create an optimized production build:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+Start the production server:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Linting
 
-## Deploy on Vercel
+```bash
+npm run lint
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project Structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+src/
+|-- app/
+|   |-- globals.css       # Tailwind setup and global styles
+|   |-- layout.tsx        # Root layout, metadata, fonts, and navigation
+|   `-- page.tsx          # Landing page composition
+|-- components/
+|   |-- ui/               # Reusable animated and visual UI components
+|   |-- FeaturedCourses.tsx
+|   |-- HeroSection.tsx
+|   |-- Navbar.tsx
+|   |-- TestimonialCards.tsx
+|   |-- UpcomingWebinars.tsx
+|   `-- Whychooseus.tsx
+|-- data/
+|   `-- music_courses.json
+`-- utils/
+    `-- utils.tsx
+```
+
+## Course Data
+
+Featured course information is read from [src/data/music_courses.json](src/data/music_courses.json). Each course includes an ID, title, slug, description, price, instructor, featured status, and image path.
+
+## Current Limitations
+
+The project currently provides a landing-page prototype. The navigation and calls-to-action link to `/courses`, `/courses/[slug]`, and `/contact`, but those routes have not been implemented yet.
+
+## License
+
+No license has been specified for this project.
