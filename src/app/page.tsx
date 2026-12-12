@@ -1,6 +1,7 @@
 // "use client"
 import FeaturedCourses from "@/components/FeaturedCourses";
 import HeroSection from "@/components/HeroSection";
+import Instructors from "@/components/Instructors";
 import Navbar from "@/components/Navbar";
 import TestimonialCards from "@/components/TestimonialCards";
 import UpcomingWebinars from "@/components/UpcomingWebinars";
@@ -12,7 +13,7 @@ import Image from "next/image";
 
 export default function Home() {
   // let [count,setCount]=useState(0)
-  console.log("hey");
+  // console.log("hey");
   
   return (
     <>
@@ -24,6 +25,7 @@ export default function Home() {
     <Whychooseus />
     <TestimonialCards />
     <UpcomingWebinars />
+    <Instructors />
     </main>
     </>
   )
